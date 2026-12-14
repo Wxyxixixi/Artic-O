@@ -227,10 +227,11 @@ protocol of [LARM](https://github.com/sylviayuan-sy/LARM). Data derives from
 ## Citation
 
 ```bibtex
-@article{wang2026artic,
-  title={Artic-O: End-to-End Articulated Object Reconstruction via Latent Geometry Learning},
+@inproceedings{wang2026artic,
+  title={Artic-O: End-to-end articulated object reconstruction via latent geometry learning},
   author={Wang, Xuyang and Li, Zhenyu and Ding, Jian and Slim, Habib and Wonka, Peter and Li, Hongdong and Elhoseiny, Mohamed},
-  journal={arXiv preprint arXiv:2606.21938},
+  booktitle={Proceedings of the SIGGRAPH Asia 2026 Conference Papers},
+  pages={1--11},
   year={2026}
 }
 ```
